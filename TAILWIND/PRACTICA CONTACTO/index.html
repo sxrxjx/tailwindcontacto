@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <section id="contacto" class="bg-orange-950 flex justify-center items-center min-h-screen shadow-2xl">
+        <div class="w-full bg-orange-800 p-8 rounded-l-lg max-w-md min-h-104">
+            <h2 class="text-white text-3xl font-semibold text-start mb-6">Contacto</h2>
+            <p class="text-white text-lg font-normal text-start mb-6">Rellena este formulario y nos pondremos en contato
+                contigo lo antes posible. ¡Gracias!</p>
+        </div>
+        <div class="w-full bg-white p-8 rounded-r-lg max-w-md">
+
+            <form class="space-y-6">
+
+                <!-- Nombre -->
+                <div class="relative">
+                    <input type="text" placeholder=" "
+                        class="peer w-full border border-gray-300 rounded-lg px-4 pt-5 pb-2 focus:outline-none focus:border-blue-500 invalid:border-red-500" />
+                    <label
+                        class="absolute left-4 top-2 text-gray-500 text-sm transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-2 peer-focus:text-sm peer-focus:text-blue-500">
+                        Nombre
+                    </label>
+                    <p class="text-red-500 text-sm mt-1 hidden peer-invalid:block">
+                        Este campo es obligatorio
+                    </p>
+                </div>
+
+                <!-- Email -->
+                <div class="relative">
+                    <input type="email" placeholder=" "
+                        class="peer w-full border border-gray-300 rounded-lg px-4 pt-5 pb-2 focus:outline-none focus:border-blue-500 invalid:border-red-500" />
+                    <label
+                        class="absolute left-4 top-2 text-gray-500 text-sm transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-2 peer-focus:text-sm peer-focus:text-blue-500">
+                        Correo Electrónico
+                    </label>
+                    <p class="text-red-500 text-sm mt-1 hidden peer-invalid:block">
+                        Introduce un email válido
+                    </p>
+                </div>
+
+                <!-- Mensaje -->
+                <div class="relative">
+                    <textarea placeholder=" " rows="4"
+                        class="peer w-full border border-gray-300 rounded-lg px-4 pt-5 pb-2 focus:outline-none focus:border-blue-500 invalid:border-red-500 resize-none"></textarea>
+                    <label
+                        class="absolute left-4 top-2 text-gray-500 text-sm transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-2 peer-focus:text-sm peer-focus:text-blue-500">
+                        Mensaje
+                    </label>
+                    <p class="text-red-500 text-sm mt-1 hidden peer-invalid:block">
+                        Escribe tu mensaje
+                    </p>
+                </div>
+
+                <!-- Botón -->
+                <button type="submit"
+                    class="w-full bg-orange-500 text-white py-2 rounded-lg hover:bg-blue-600 transition">
+                    Enviar
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+
+
+</body>
+
+</html>
